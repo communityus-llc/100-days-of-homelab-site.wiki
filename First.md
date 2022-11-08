@@ -1,1 +1,1 @@
-The wiki pages are spelt out numerically.
+[We are setting up a homelab similar to Techno Tim](https://www.youtube.com/watch?v=UoOcLXfa8EU&t=268s)
