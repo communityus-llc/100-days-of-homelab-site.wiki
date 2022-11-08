@@ -18,6 +18,7 @@ sudo /etc/init.d/mysql restart
 exit
 ```
 #
+192.168.0.25:6443 point to:
 ```
 load_module /usr/lib/nginx/modules/ngx_stream_module.so;
 
@@ -25,8 +26,8 @@ events {}
 
 stream {
   upstream k3s_servers {
-    server 192.168.0.???:6443;
-    server 192.168.0.??:6443;
+    server 192.168.0.80:6443;
+    server 192.168.0.110:6443;
   }
 
   server {
