@@ -17,6 +17,24 @@ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
 sudo /etc/init.d/mysql restart
 exit
 ```
+#
+```
+load_module /usr/lib/nginx/modules/ngx_stream_module.so;
+
+events {}
+
+stream {
+  upstream k3s_servers {
+    server 192.168.0.???:6443;
+    server 192.168.0.??:6443;
+  }
+
+  server {
+    listen 6443;
+    proxy_pass k3s_servers;
+  }
+}
+```
 # Ref
 Different versions of mariadb:
 ```
