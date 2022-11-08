@@ -67,6 +67,13 @@ Below: `K3S_URL=https://192.168.0.25:6443` would of worked too I think instead o
 export K3S_DATASTORE_ENDPOINT='mysql://rancher:K3S@Passw0rd@tcp(192.168.0.133:3306)/k3s'
 curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION=v1.24.7+k3s1 sh -s - server --node-taint CriticalAddonsOnly=true:NoExecute --token=K101d3b72ab3e3bf4ea31cbd63bcc11782f2ab53ca5834e4bbce4fee81953b2f06b::server:65eed01eb37628dd20d962c601b57fc4 --tls-san 192.168.0.25
 ```
+Database Details:
+```
+192.168.0.133:3306
+rancher
+K3S@Passw0rd
+table: k3s
+```
 # FAQ
 Issue 1: https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
