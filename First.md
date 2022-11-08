@@ -17,3 +17,24 @@ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
 sudo /etc/init.d/mysql restart
 exit
 ```
+# Ref
+Different versions of mariadb:
+```
+Note, selecting 'mariadb-server-core-5.5' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-5.1' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-5.2' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-5.3' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-5.5' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-core-10.0' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-core-10.1' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-core-10.2' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-core-10.3' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-core-10.4' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-core-10.5' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-10.0' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-10.1' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-10.2' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-10.3' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-10.4' for glob 'mariadb-server-*'
+Note, selecting 'mariadb-server-10.5' for glob 'mariadb-server-*'
+```
