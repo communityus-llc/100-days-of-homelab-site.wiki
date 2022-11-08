@@ -80,6 +80,11 @@ Issue 1: https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 Forgot to swap out the token also didn't have `--token` had node version of the variable.
 FIX: Either create new db table or login to db and remove it.
 ```
+Issue 2: 509 certificate error, 10+ database errors
+```
+We haven't tweaked mariadb to be tolerant of these errors. For now run:
+sudo mysqladmin flush-hosts
+```
 # Ref
 Different versions of mariadb:
 ```
