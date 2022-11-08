@@ -53,6 +53,8 @@ sudo k3s kubectl get node
 sudo cat /var/lib/rancher/k3s/server/token
 exit
 ```
+Check: `kubeVersion: < 1.25.0-0`
+- https://github.com/rancher/rancher/blob/release/v2.7/chart/Chart.yaml
 # Ref
 Different versions of mariadb:
 ```
