@@ -35,6 +35,13 @@ stream {
   }
 }
 ```
+resume
+```
+sudo nginx -s reload
+sudo systemctl restart nginx
+sudo systemctl status nginx
+exit
+```
 # Ref
 Different versions of mariadb:
 ```
