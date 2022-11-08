@@ -1,4 +1,8 @@
-[We are setting up a homelab similar to Techno Tim](https://www.youtube.com/watch?v=UoOcLXfa8EU&t=268s)
+[We are setting up a homelab similar to Techno Tim](https://www.youtube.com/watch?v=UoOcLXfa8EU)
+- Database part starts at 268s: https://www.youtube.com/watch?v=UoOcLXfa8EU&t=268s
+#
+https://linuxize.com/post/how-to-enable-ssh-on-raspberry-pi/
+- On a new Raspbian OS Lite install ssh isn't enabled yet: `sudo systemctl enable ssh`
 ```
 sudo apt update
 sudo apt install mariadb-server-10.3 -y
