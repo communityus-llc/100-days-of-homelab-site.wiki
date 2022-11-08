@@ -47,7 +47,7 @@ exit
 #
 ```
 export K3S_DATASTORE_ENDPOINT='mysql://rancher:K3S@Passw0rd@tcp(192.168.0.133:3306)/k3s'
-curl -sfL https://get.k3s.io | sh -s - server --node-taint CriticalAddonsOnly=true:NoExecute --tls-san 192.168.0.25
+curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION=v1.24.7+k3s1 sh -s - server --node-taint CriticalAddonsOnly=true:NoExecute --tls-san 192.168.0.25
 journalctl -xe
 sudo k3s kubectl get node
 sudo cat /var/lib/rancher/k3s/server/token
