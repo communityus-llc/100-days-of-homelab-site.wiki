@@ -85,6 +85,7 @@ Issue 2: 509 certificate error, 10+ database errors
 We haven't tweaked mariadb to be tolerant of these errors. For now run:
 sudo mysqladmin flush-hosts
 ```
+Issue 3: Failed to find memory cgroup, you may need to add "cgroup_memory=1 cgroup_enable=memory" to your linux cmdline (/boot/cmdline.txt on a Raspberry Pi)
 # Ref
 Different versions of mariadb:
 ```
