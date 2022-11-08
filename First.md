@@ -5,7 +5,7 @@ https://linuxize.com/post/how-to-enable-ssh-on-raspberry-pi/
 - On a new Raspbian OS Lite install ssh isn't enabled yet: `sudo systemctl enable ssh`
 ```
 sudo apt update
-sudo apt install mariadb-server-10.3 -y
+sudo apt install mariadb-server-10.5 -y
 sudo mysql_secure_installation
 sudo mysql -u root
 CREATE DATABASE `k3s`;
