@@ -96,7 +96,9 @@ sudo nano ~/.kube/config
 #server: https://192.168.0.25:6443 not 127.0.0.1
 ```
 ![image](https://user-images.githubusercontent.com/37284476/200751470-b18acd91-2673-436d-a34d-f92dee838f96.png)
-
+#
+Some ambiguity in the docs below is what I ran.
+ref: https://docs.ranchermanager.rancher.io/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster and https://artifacthub.io/packages/helm/rancher-stable/rancher
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
