@@ -89,6 +89,12 @@ Node token was same as server token: `sudo cat /var/lib/rancher/k3s/server/node-
 ```
 curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION=v1.24.7+k3s1 K3S_URL=https://192.168.0.25:6443 K3S_TOKEN=K107411adbb3ec3f90b5b898dd50b312f464b08590891cd935ae640fde7d5bc7ead::server:6192d390a09c5f66d287a1357cfa746e sh -
 ```
+#
+```
+sudo cat /etc/rancher/k3s/k3s.yaml
+sudo nano ~/.kube/config
+#server: https://192.168.0.25:6443 not 127.0.0.1
+```
 ![image](https://user-images.githubusercontent.com/37284476/200751470-b18acd91-2673-436d-a34d-f92dee838f96.png)
 
 # FAQ
