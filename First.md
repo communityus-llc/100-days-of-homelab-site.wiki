@@ -78,17 +78,17 @@ K3S@Passw0rd
 table: k3s
 ```
 # FAQ
-Issue 1: https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
+**Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
 Forgot to swap out the token also didn't have `--token` had node version of the variable.
 FIX: Either create new db table or login to db and remove it.
 ```
-Issue 2: 509 certificate error, 10+ database errors
+**Issue 2:** 509 certificate error, 10+ database errors
 ```
 We haven't tweaked mariadb to be tolerant of these errors. For now run:
 sudo mysqladmin flush-hosts
 ```
-Issue 3: Failed to find memory cgroup, you may need to add "cgroup_memory=1 cgroup_enable=memory" to your linux cmdline (/boot/cmdline.txt on a Raspberry Pi)
+**Issue 3:** Failed to find memory cgroup, you may need to add "cgroup_memory=1 cgroup_enable=memory" to your linux cmdline (/boot/cmdline.txt on a Raspberry Pi)
 # Ref
 ```
 journalctl -xe
