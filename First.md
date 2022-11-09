@@ -34,7 +34,7 @@ if you get locked out
 FLUSH HOSTS;
 ```
 #
-192.168.0.25:6443 point to:
+For us 192.168.0.25:6443 point to:
 - database on: 192.168.0.133
 ```
 load_module /usr/lib/nginx/modules/ngx_stream_module.so;
