@@ -83,6 +83,8 @@ rancher
 K3S@Passw0rd
 table: k3s
 ```
+#
+Node token was same as server token: `sudo cat /var/lib/rancher/k3s/server/node-token` same as `sudo cat /var/lib/rancher/k3s/server/token`
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
