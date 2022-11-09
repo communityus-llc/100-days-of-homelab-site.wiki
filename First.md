@@ -17,15 +17,21 @@ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
 sudo /etc/init.d/mysql restart
 exit
 ```
-put the below command into MySQL window
+Updated live during the video.
+#
+put the below commands into MySQL window to add more tolerance for errors. This at one point was a security feature.
 ```
 SET GLOBAL max_connect_errors=10000;
 set global max_connections = 200;
-check veritable using command-
 ```
+check veritable using command-
 ```
 show variables like "max_connections";
 show variables like "max_connect_errors";
+```
+if you get locked out
+```
+FLUSH HOSTS;
 ```
 #
 192.168.0.25:6443 point to:
