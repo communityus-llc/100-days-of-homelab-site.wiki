@@ -143,7 +143,6 @@ subjects:
 Some ambiguity in the docs below is what I ran.
 ref: https://docs.ranchermanager.rancher.io/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster and https://artifacthub.io/packages/helm/rancher-stable/rancher
 ```
-```
 helm upgrade --install rancher rancher-stable/rancher \
    --namespace cattle-system \
    --set proxy=http://${proxy_host} \
