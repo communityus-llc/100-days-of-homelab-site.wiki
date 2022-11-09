@@ -169,6 +169,9 @@ helm upgrade --install rancher rancher-stable/rancher \
    --set proxy=http://${proxy_host} \
    --set noProxy=127.0.0.0/8\\,10.0.0.0/8\\,cattle-system.svc\\,172.16.0.0/12\\,192.168.0.0/16\\,.svc\\,.cluster.local
 ```
+```
+kubectl get secret --namespace cattle-system bootstrap-secret -o go-template='{{.data.bootstrapPassword|base64decode}}{{ "\n" }}'
+```
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
