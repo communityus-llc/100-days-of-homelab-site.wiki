@@ -56,14 +56,7 @@ exit
 ```
 #
 https://youtu.be/UoOcLXfa8EU?t=450
-```
-export K3S_DATASTORE_ENDPOINT='mysql://rancher:K3S@Passw0rd@tcp(192.168.0.133:3306)/k3s'
-curl -sfL https://get.k3s.io | INSTALL_K3S_VERSION=v1.24.7+k3s1 sh -s - server --node-taint CriticalAddonsOnly=true:NoExecute --tls-san 192.168.0.25
-journalctl -xe
-sudo k3s kubectl get node
-sudo cat /var/lib/rancher/k3s/server/token
-exit
-```
+#
 Check: `kubeVersion: < 1.25.0-0`
 - https://github.com/rancher/rancher/blob/release/v2.7/chart/Chart.yaml
 #
@@ -97,6 +90,10 @@ sudo mysqladmin flush-hosts
 ```
 Issue 3: Failed to find memory cgroup, you may need to add "cgroup_memory=1 cgroup_enable=memory" to your linux cmdline (/boot/cmdline.txt on a Raspberry Pi)
 # Ref
+```
+journalctl -xe
+sudo k3s kubectl get node
+```
 Different versions of mariadb:
 ```
 Note, selecting 'mariadb-server-core-5.5' for glob 'mariadb-server-*'
