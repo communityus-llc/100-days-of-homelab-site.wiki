@@ -140,13 +140,8 @@ subjects:
 #
 `kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml`
 #
-Some ambiguity in the docs below is what I ran.
-ref: https://docs.ranchermanager.rancher.io/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster and https://artifacthub.io/packages/helm/rancher-stable/rancher
 ```
-helm upgrade --install rancher rancher-stable/rancher \
-   --namespace cattle-system \
-   --set proxy=http://${proxy_host} \
-   --set noProxy=127.0.0.0/8\\,10.0.0.0/8\\,cattle-system.svc\\,172.16.0.0/12\\,192.168.0.0/16\\,.svc\\,.cluster.local
+curl https://raw.githubusercontent.com/helm/helm/master/scripts/get-helm-3 | bash
 ```
 ### Did these in a few orders until we were all set.
 ```
@@ -160,6 +155,19 @@ above gave errors in the video so I went back and did the recommended.
 #
 visit here when ready:
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
+```
+# Part Two
+```
+helm repo add rancher-stable https://releases.rancher.com/server-charts/stable
+```
+#
+Some ambiguity in the docs below is what I ran.
+ref: https://docs.ranchermanager.rancher.io/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster and https://artifacthub.io/packages/helm/rancher-stable/rancher
+```
+helm upgrade --install rancher rancher-stable/rancher \
+   --namespace cattle-system \
+   --set proxy=http://${proxy_host} \
+   --set noProxy=127.0.0.0/8\\,10.0.0.0/8\\,cattle-system.svc\\,172.16.0.0/12\\,192.168.0.0/16\\,.svc\\,.cluster.local
 ```
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
