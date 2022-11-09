@@ -178,6 +178,11 @@ To get just the bootstrap password on its own, run:
 ```
 kubectl get secret --namespace cattle-system bootstrap-secret -o go-template='{{.data.bootstrapPassword|base64decode}}{{ "\n" }}'
 ```
+#
+Windows
+```
+C:\Windows\System32\drivers\etc
+```
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
