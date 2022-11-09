@@ -97,8 +97,59 @@ sudo nano ~/.kube/config
 ```
 ![image](https://user-images.githubusercontent.com/37284476/200751470-b18acd91-2673-436d-a34d-f92dee838f96.png)
 #
+Setup kubectl if you don't have: i use windows 10 linux subsystem, other guides will exaplain this more
+```
+sudo apt update
+curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+curl -LO "https://dl.k8s.io/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256"
+echo "$(cat kubectl.sha256)  kubectl" | sha256sum --check
+sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
+kubectl version --client --output=yaml
+sudo apt-get install -y apt-transport-https ca-certificates curl
+#sudo cat /etc/rancher/k3s/k3s.yaml
+#exit
+#mkdir .kube
+#sudo nano ~/.kube/config
+```
+`nano dashboard.admin-user.yml`
+
+```
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: admin-user
+  namespace: kubernetes-dashboard
+```
+
+`nano dashboard.admin-user-role.yml`
+
+```
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: admin-user
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+- kind: ServiceAccount
+  name: admin-user
+  namespace: kubernetes-dashboard
+```
+#
+`kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml`
+#
 Some ambiguity in the docs below is what I ran.
 ref: https://docs.ranchermanager.rancher.io/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster and https://artifacthub.io/packages/helm/rancher-stable/rancher
+```
+```
+helm upgrade --install rancher rancher-stable/rancher \
+   --namespace cattle-system \
+   --set proxy=http://${proxy_host} \
+   --set noProxy=127.0.0.0/8\\,10.0.0.0/8\\,cattle-system.svc\\,172.16.0.0/12\\,192.168.0.0/16\\,.svc\\,.cluster.local
+```
+```
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
