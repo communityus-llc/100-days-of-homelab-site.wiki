@@ -155,7 +155,6 @@ above gave errors in the video so I went back and did the recommended.
 #
 visit here when ready:
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
-```
 # Part Two
 ```
 helm repo add rancher-stable https://releases.rancher.com/server-charts/stable
