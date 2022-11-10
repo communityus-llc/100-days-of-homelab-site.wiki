@@ -1,6 +1,8 @@
 Welcome to the 100-days-of-homelab-site wiki!
 #
 The wiki pages are spelt out numerically.
+- [First](https://github.com/communityus-llc/100-days-of-homelab-site/wiki/First)
+- [Second](https://github.com/communityus-llc/100-days-of-homelab-site/wiki/Second)
 #
 They are meant to be companions to these two guides:
 - https://docs.technotim.live/posts/k3s-ha-install/
