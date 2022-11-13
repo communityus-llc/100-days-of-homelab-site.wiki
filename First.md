@@ -1,3 +1,8 @@
+#
+Diagram I should of started with:
+![image](https://user-images.githubusercontent.com/37284476/201502878-2b43121e-ca51-4d36-9e65-ef35c9509c9d.png)
+
+#
 [We are setting up a homelab similar to Techno Tim](https://www.youtube.com/watch?v=UoOcLXfa8EU)
 - Database part starts at 268s: https://www.youtube.com/watch?v=UoOcLXfa8EU&t=268s
 #
