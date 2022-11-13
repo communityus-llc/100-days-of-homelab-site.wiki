@@ -1,4 +1,8 @@
 Welcome to the 100-days-of-homelab-site wiki!
+# K3S Prerequisite List
+Map out IP addresses (example on First page)
+Set hostnames to match desired function
+Make sure you can ssh into everything
 #
 The wiki pages are spelt out numerically.
 - [First](https://github.com/communityus-llc/100-days-of-homelab-site/wiki/First)
