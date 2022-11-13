@@ -1,6 +1,7 @@
 #
 Diagram I should of started with:
-![image](https://user-images.githubusercontent.com/37284476/201502878-2b43121e-ca51-4d36-9e65-ef35c9509c9d.png)
+![image](https://user-images.githubusercontent.com/37284476/201502950-6c661e01-b8bc-4cd2-8420-5c519003293e.png)
+
 
 #
 [We are setting up a homelab similar to Techno Tim](https://www.youtube.com/watch?v=UoOcLXfa8EU)
