@@ -1,4 +1,4 @@
-Make sure to complete the prerequisite list on the homepage.
+Make sure to complete the prerequisite list on the home wiki.
 #
 Diagram I should of started with:
 ![image](https://user-images.githubusercontent.com/37284476/201502950-6c661e01-b8bc-4cd2-8420-5c519003293e.png)
