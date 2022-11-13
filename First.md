@@ -1,7 +1,8 @@
 #
 Diagram I should of started with:
 ![image](https://user-images.githubusercontent.com/37284476/201502950-6c661e01-b8bc-4cd2-8420-5c519003293e.png)
-
+#
+My masters have a second NIC which I mention in the video. This is optional and I only fool around with it at the end.
 
 #
 [We are setting up a homelab similar to Techno Tim](https://www.youtube.com/watch?v=UoOcLXfa8EU)
