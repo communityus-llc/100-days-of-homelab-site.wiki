@@ -18,3 +18,9 @@ Official Guides:
 - https://kubernetes.io/docs/tasks/tools/
 - https://cert-manager.io/docs/installation/
 - https://docs.ranchermanager.rancher.io/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster
+#
+Recommendations:
+![image](https://user-images.githubusercontent.com/37284476/201510028-d29ebe37-9e41-4569-81e6-53614cdd2769.png)
+#
+Other Planning Tips:
+![image](https://user-images.githubusercontent.com/37284476/201510002-22c43834-f14e-4504-ad56-ad3500c6f633.png)
