@@ -11,6 +11,9 @@ My masters have a second NIC which I mention in the video. This is optional and 
 #
 https://linuxize.com/post/how-to-enable-ssh-on-raspberry-pi/
 - On a new Raspbian OS Lite install ssh isn't enabled yet: `sudo systemctl enable ssh`
+#
+Then: `sudo systemctl enable ssh`
+- It is recommended to use ssh keys over passwords.
 ```
 sudo apt update
 sudo apt install mariadb-server-10.5 -y
