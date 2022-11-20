@@ -193,6 +193,7 @@ kubectl get secret --namespace cattle-system bootstrap-secret -o go-template='{{
 Windows
 ```
 C:\Windows\System32\drivers\etc
+ipconfig /flushdns
 ```
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
@@ -206,6 +207,14 @@ We haven't tweaked mariadb to be tolerant of these errors. For now run:
 sudo mysqladmin flush-hosts
 ```
 **Issue 3:** Failed to find memory cgroup, you may need to add "cgroup_memory=1 cgroup_enable=memory" to your linux cmdline (/boot/cmdline.txt on a Raspberry Pi)
+```
+N/A - maybe in issues
+```
+**Issue 4:** Uninstall and drop database.
+```
+DROP DATABASE 'k3s'
+//use with care
+```
 # Ref
 ```
 journalctl -xe
