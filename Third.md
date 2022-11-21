@@ -39,3 +39,10 @@ Step 3: Start the Kubeapps Dashboard
 ```
   kubectl port-forward -n kubeapps svc/kubeapps 8080:80
 ```
+### Ingress
+
+Setup Ingress and point `my.kubeapps.internal` to your load balancer. I do this in video here: 
+```
+C:\Windows\System32\drivers\etc
+ipconfig /flushdns
+```
