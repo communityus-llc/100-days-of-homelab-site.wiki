@@ -15,6 +15,48 @@ setenv bootargs console=ttyS1,115200n8 root=/dev/mtdblock3 rootfstype=squashfs i
 saveenv
 ```
 ```
+[  817.322981] RTL871X: assoc success
+j���'help'
+isvp_t20# 
+Unknown command 'U-Bo�command 'Board:' - try 'help'
+isvp_t20# 
+Unknown command 'Board:' - try 'help'
+isvp_t20# 
+Unknown command 'Board:' - try 'help'
+isvp_t20# U-Boot 2013.07 (Aug 20 2018 - 21:55:34)
+Unknown command 'U-Boot' - try 'help'
+isvp_t20# 
+Unknown command 'U-Boot' - try 'help'
+isvp_t20# o
+Unknown command 'o' - try 'help'
+isvp_t20# Board: ISVP (Inge 
+Unknown command 'Board:' - try 'help'
+isvp_t20#  H��~��Ł0800̂�
+
+c�k����j�!��r86720000
+�����250000000
+
+-�lk�50000000
+
+pclk  125000000
+
+DDRC_DLP:0000f003
+
+�Board:' - try 'help'
+isvp_t20# 
+Unknown command 'Board:' - try 'help'
+isvp_t20# 
+Unknown command 'Board:' - try 'help'
+isvp_t20# U-Boot 2013.07 (Aug 20 2018 - 21:55:34)
+Unknown command 'U-Boot' - try 'help'
+isvp_t20# 
+Unknown command 'U-Boot' - try 'help'
+isvp_t20# 
+Unknown �����'U-Boo|' - �H����+���RU�+�7�'HR* *l�R�e 
+Unknown command '�5�����k��k��}�ɂj���k���' - try 'help'
+isvp_t20# �5��   ����k��k��}��� j���k��� ���
+```
+```
 MP4--------->Sys_time_checkntp failed!
 [  150.011329] RTL871X: assoc success
 MP4--------->Sys_time_checkntp failed!
