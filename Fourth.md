@@ -1,3 +1,4 @@
+Ingenic XBurst T20 SoC
 ```
 MP4--------->Sys_time_checkntp failed!
 [  150.011329] RTL871X: assoc success
