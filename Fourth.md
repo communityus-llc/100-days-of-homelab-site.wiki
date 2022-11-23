@@ -6,6 +6,8 @@
 - init=/linuxrc
 - rootfstype=squashfs
 - root=/dev/mtdblock3
+#
+IPC_flash_up.bin
 # change
 `init=/bin/sh`
 ```
