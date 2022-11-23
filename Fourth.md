@@ -6,6 +6,12 @@
 - init=/linuxrc
 - rootfstype=squashfs
 - root=/dev/mtdblock3
+# change
+`init=/bin/sh`
+```
+setenv bootargs console=ttyS1,115200n8 root=/dev/mtdblock3 rootfstype=squashfs init=/bin/sh mem=64M memsize=64M
+saveenv
+```
 ```
 MP4--------->Sys_time_checkntp failed!
 [  150.011329] RTL871X: assoc success
