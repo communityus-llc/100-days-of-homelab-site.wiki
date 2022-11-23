@@ -1,4 +1,5 @@
-Ingenic XBurst T20 SoC
+# Ingenic XBurst T20 SoC
+Net:   Jz4775-9161
 ```
 MP4--------->Sys_time_checkntp failed!
 [  150.011329] RTL871X: assoc success
