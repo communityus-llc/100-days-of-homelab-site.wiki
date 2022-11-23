@@ -1,34 +1,38 @@
 - https://forums.raspberrypi.com/viewtopic.php?t=330693
+- https://forums.raspberrypi.com/viewtopic.php?t=319736
 #
 config.txt:
 Code: [Select all](https://forums.raspberrypi.com/viewtopic.php?t=330693#)
-
+```
 [all]
 gpu_mem=16
 enable_uart=1
 core_freq=250
 dtparam=uart1=on
 dtoverlay=uart1,txd1_pin=32,rxd1_pin=33
-
+```
 I also have i2c_arm and spi on.
 
 cmdline.txt:
 Code: [Select all](https://forums.raspberrypi.com/viewtopic.php?t=330693#)
-
+```
 console=ttyS0,115200 console=tty1 root=PARTUUID=e29fc0df-02 rootfstype=ext4 fsck.repair=yes rootwait
 setserial for ttyAMA0
+```
 Code: [Select all](https://forums.raspberrypi.com/viewtopic.php?t=330693#)
-
+```
 setserial -g /dev/ttyAMA0
 /dev/ttyAMA0, UART: undefined, Port: 0x0000, IRQ: 81
 setserial for ttyS0
+```
 Code: [Select all](https://forums.raspberrypi.com/viewtopic.php?t=330693#)
-
+```
 setserial -g /dev/ttyS0
 /dev/ttyS0, UART: 16550, Port: 0x0000, IRQ: 53
 full raspi-gpio
+```
 Code: [Select all](https://forums.raspberrypi.com/viewtopic.php?t=330693#)
-
+```
 raspi-gpio get
 BANK0 (GPIO 0 to 27):
 GPIO 0: level=1 fsel=0 func=INPUT
@@ -88,9 +92,10 @@ GPIO 51: level=1 fsel=4 alt=0 func=SD0_DAT1
 GPIO 52: level=1 fsel=4 alt=0 func=SD0_DAT2
 GPIO 53: level=1 fsel=4 alt=0 func=SD0_DAT3
 and last "ps ax |grep -i getty"
-
+```
 Code: [Select all](https://forums.raspberrypi.com/viewtopic.php?t=330693#)
-
+```
 ps ax |grep -i getty
   460 tty1     Ss+    0:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
   461 ttyS0    Ss+    0:00 /sbin/agetty -o -p -- \u --keep-baud 115200,57600,38400,9600 ttyS0 vt220
+```
