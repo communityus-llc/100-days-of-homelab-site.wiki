@@ -47,6 +47,7 @@ SF: Detected GD25Q128
 
 --->probe spend 4 ms
 ```
+http://www.jovision-usa.com/jvsh210.html
 ```
 reading IPC_flash_up.bin
 7798989 bytes read in 476 ms (15.6 MiB/s)
