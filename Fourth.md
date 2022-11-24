@@ -5,6 +5,7 @@ https://github.com/openmiko/openmiko
 - do it: https://github.com/openmiko/openmiko/blob/d4bc71a22556bbbe2f68528b9a0f82dfd4d2fd6e/doc/SXJ02ZM/SXJ02ZM_instructions.md
 - buy it: https://www.wyze.com/products/wyze-cam-v2?related_selling_plan=41618559008930&variant=42537265692834
 - https://www.reddit.com/r/wyzecam/comments/k0zocr/looks_like_the_v3_is_using_the_ingenic_t31_which/
+- https://github.com/openmiko/openmiko/issues/36#issuecomment-945778851 v3
 ```
 Hello all. What are the options for the wifi. i cannot figure out how to get WPA2-Personal working and its refusing to connect at all
 [12:27](https://openmiko.slack.com/archives/C01B5DQA08G/p1657693657558829)
