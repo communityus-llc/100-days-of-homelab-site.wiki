@@ -2,6 +2,7 @@
 https://github.com/openmiko/openmiko
 - https://github.com/anmaped/openfang
 - https://github.com/samtap/fang-hacks
+- do it: https://github.com/openmiko/openmiko/blob/d4bc71a22556bbbe2f68528b9a0f82dfd4d2fd6e/doc/SXJ02ZM/SXJ02ZM_instructions.md
 #
 https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/search?p=2&q=Product+ID+is+not%3A&type=issues
 #
