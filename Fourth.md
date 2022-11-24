@@ -3,6 +3,7 @@ https://github.com/openmiko/openmiko
 - https://github.com/anmaped/openfang
 - https://github.com/samtap/fang-hacks
 - do it: https://github.com/openmiko/openmiko/blob/d4bc71a22556bbbe2f68528b9a0f82dfd4d2fd6e/doc/SXJ02ZM/SXJ02ZM_instructions.md
+- buy it: https://www.wyze.com/products/wyze-cam-v2?related_selling_plan=41618559008930&variant=42537265692834
 #
 https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/search?p=2&q=Product+ID+is+not%3A&type=issues
 #
