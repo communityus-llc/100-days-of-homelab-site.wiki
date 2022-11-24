@@ -1,6 +1,7 @@
 #
 https://github.com/openmiko/openmiko
-https://github.com/anmaped/openfang
+- https://github.com/anmaped/openfang
+- https://github.com/samtap/fang-hacks
 #
 https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/search?p=2&q=Product+ID+is+not%3A&type=issues
 #
