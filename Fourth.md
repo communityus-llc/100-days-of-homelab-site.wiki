@@ -2,6 +2,8 @@
 https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/search?p=2&q=Product+ID+is+not%3A&type=issues
 #
 https://github.com/EddiG/JVS-H411-repair
+#
+https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/issues/980
 # Ingenic XBurst T20 SoC
 - Net:   Jz4775-9161
 - console=ttyS1,115200n8 mem=39M@0x0 ispmem=8M@0x2700000 rmem=17M@0x2F00000 init=/linuxrc rootfstype=squashfs root=/dev/mtdblock3 rw mtdparts=jz_sfc:256K(boot),5120K(appfs),2560K(kernel),2560K(rootfs),5248K(backup),64K(uid),64K(hwconfig),-(config)
