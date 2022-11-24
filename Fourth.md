@@ -14,6 +14,7 @@ https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/issues/980
 - root=/dev/mtdblock3
 #
 IPC_flash_up.bin
+- https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/issues/1741#issuecomment-1066129554
 # change
 `init=/bin/sh`
 ```
@@ -698,3 +699,5 @@ Video--------->HardWare Trun to DayModess...
 Video--------->powertype---ST_ISP_ANTIFLICKER_50HZ
 --------->ST_ISP_ANTIFLICKER_50HZ
 ```
+#
+https://www.openipcam.com/
