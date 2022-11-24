@@ -28,6 +28,7 @@ IPC_flash_up.bin
 setenv bootargs console=ttyS1,115200n8 root=/dev/mtdblock3 rootfstype=squashfs init=/bin/sh mem=64M memsize=64M
 saveenv
 ```
+https://github.com/AMoo-Miki/homebridge-tuya-lan/issues/4#issuecomment-611018113
 ```
 reading IPC_flash_up.bin
 11075648 bytes read in 673 ms (15.7 MiB/s)
