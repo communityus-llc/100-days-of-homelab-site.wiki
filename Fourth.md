@@ -15,6 +15,24 @@ setenv bootargs console=ttyS1,115200n8 root=/dev/mtdblock3 rootfstype=squashfs i
 saveenv
 ```
 ```
+reading IPC_flash_up.bin
+11075648 bytes read in 673 ms (15.7 MiB/s)
+
+Product ID :jz_
+Product TYPE :
+Product VERSION :Z�l�
+Update information :30
+
+Can't update the system,Product ID is not: "IPC"!!!!
+
+gpio_request lable = gpioinit gpio = 49
+gpio: pin 49 (gpio 49) value is 1
+the manufacturer c8
+SF: Detected GD25Q128
+
+--->probe spend 4 ms
+```
+```
 [  817.322981] RTL871X: assoc success
 j���'help'
 isvp_t20# 
