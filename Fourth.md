@@ -1,4 +1,7 @@
 #
+https://github.com/openmiko/openmiko
+https://github.com/anmaped/openfang
+#
 https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/search?p=2&q=Product+ID+is+not%3A&type=issues
 #
 https://github.com/EddiG/JVS-H411-repair
