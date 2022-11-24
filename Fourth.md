@@ -4,6 +4,37 @@ https://github.com/openmiko/openmiko
 - https://github.com/samtap/fang-hacks
 - do it: https://github.com/openmiko/openmiko/blob/d4bc71a22556bbbe2f68528b9a0f82dfd4d2fd6e/doc/SXJ02ZM/SXJ02ZM_instructions.md
 - buy it: https://www.wyze.com/products/wyze-cam-v2?related_selling_plan=41618559008930&variant=42537265692834
+```
+Hello all. What are the options for the wifi. i cannot figure out how to get WPA2-Personal working and its refusing to connect at all
+[12:27](https://openmiko.slack.com/archives/C01B5DQA08G/p1657693657558829)
+also why did it make a new account for me lol
+white_check_mark
+eyes
+raised_hands
+
+
+
+
+
+
+
+
+  [12:33 AM](https://openmiko.slack.com/archives/C01B5DQA08G/p1657693991232889)
+https://github.com/openmiko/openmiko/issues/75
+[#75 no wifi Wyze Cam V2](https://github.com/openmiko/openmiko/issues/75)
+random: Trying to read entropy from /dev/random
+Successfully initialized wpa_supplicant
+Initializing interface 'wlan0' conf '/etc/wpa_supplicant.conf' driver 'nl80211' ctrl_interface 'N/A' bridge 'N/A'
+Configuration file '/etc/wpa_supplicant.conf' -> '/etc/wpa_supplicant.conf'
+Reading configuration file '/etc/wpa_supplicant.conf'
+Show more
+<https://github.com/[openmiko/openmiko](https://github.com/openmiko/openmiko)|openmiko/openmiko>openmiko/openmiko | Jul 13th | Added by [GitHub](https://openmiko.slack.com/services/B020AFF5CTX)
+
+
+
+  [7:25 AM](https://openmiko.slack.com/archives/C01B5DQA08G/p1657718729916409)
+I think the network card only supports WPA
+```
 #
 https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/search?p=2&q=Product+ID+is+not%3A&type=issues
 #
