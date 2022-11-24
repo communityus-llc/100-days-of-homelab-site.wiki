@@ -48,6 +48,22 @@ SF: Detected GD25Q128
 --->probe spend 4 ms
 ```
 ```
+reading IPC_flash_up.bin
+7798989 bytes read in 476 ms (15.6 MiB/s)
+
+Product ID :IPC
+Product TYPE :ash
+Product VERSION :NVS.f
+Update information :1
+
+Can't update the system,Product type is not: "H210-01" or "H210-16"!!!!
+
+gpio_request lable = gpioinit gpio = 49
+gpio: pin 49 (gpio 49) value is 1
+the manufacturer c8
+SF: Detected GD25Q128
+```
+```
 [  817.322981] RTL871X: assoc success
 j���'help'
 isvp_t20# 
