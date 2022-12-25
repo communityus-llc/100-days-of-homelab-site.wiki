@@ -195,7 +195,7 @@ Windows
 C:\Windows\System32\drivers\etc
 ipconfig /flushdns
 ```
-if have vscode: `code C:\Windows\System32\drivers\etc\ipconfig`
+if have vscode: `code C:\Windows\System32\drivers\etc\hosts`
 # FAQ
 **Issue 1:** https://github.com/communityus-llc/100-days-of-homelab-site/issues/1
 ```
