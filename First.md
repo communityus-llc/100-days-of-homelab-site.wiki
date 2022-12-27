@@ -171,6 +171,10 @@ visit here when ready:
 helm repo add rancher-stable https://releases.rancher.com/server-charts/stable
 ```
 #
+cert manager
+- https://cert-manager.io/docs/installation/
+- https://ranchermanager.docs.rancher.com/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster#4-install-cert-manager
+#
 Some ambiguity in the docs below is what I ran.
 ref: https://docs.ranchermanager.rancher.io/v2.5/pages-for-subheaders/install-upgrade-on-a-kubernetes-cluster and https://artifacthub.io/packages/helm/rancher-stable/rancher
 ```
