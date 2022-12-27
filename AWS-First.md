@@ -3,4 +3,15 @@
 #
 `kubectl create -f kubeapps.admin-user-role.yml`
 #
-kubectl get service nginx-ingress-nginx-controller --namespace=default
+`kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml`
+#
+`kubectl create -f dashboard.admin-user.yml -f dashboard.admin-user-role.yml`
+#
+`kubectl -n kubernetes-dashboard create token admin-user`
+#
+`kubectl proxy`
+- http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
+- http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/secret/default/kubeapps-operator-token?namespace=default
+
+#
+`kubectl get service nginx-ingress-nginx-controller --namespace=default`
