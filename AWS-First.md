@@ -14,6 +14,10 @@
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/secret/default/kubeapps-operator-token?namespace=default
 #
 `kubectl port-forward -n kubeapps svc/kubeapps 8080:80`
+#
+gitlab: `packages/ops/configs/redis-values.yaml` and deploy with kubeapps
+#
+helm install -f ./packages/ops/configs/nginx-ingress-aws-values.yml nginx ingress-nginx/ingress-nginx
 # Fails
 `kubectl delete statefulset --all`
 #
