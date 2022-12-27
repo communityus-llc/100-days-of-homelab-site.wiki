@@ -14,6 +14,10 @@
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/secret/default/kubeapps-operator-token?namespace=default
 #
 `kubectl port-forward -n kubeapps svc/kubeapps 8080:80`
+# Fails
+`kubectl delete statefulset --all`
+#
+`helm uninstall dev-redis`
 - http://localhost:8080/
 
 #
