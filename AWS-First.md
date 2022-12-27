@@ -12,6 +12,7 @@
 `kubectl proxy`
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
 - http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/secret/default/kubeapps-operator-token?namespace=default
+- http://localhost:8080/
 
 #
 `kubectl get service nginx-ingress-nginx-controller --namespace=default`
