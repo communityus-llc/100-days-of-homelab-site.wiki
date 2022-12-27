@@ -2,3 +2,5 @@
 - https://github.com/communityus-llc/100-days-of-homelab-site/wiki/Third
 #
 `kubectl create -f kubeapps.admin-user-role.yml`
+#
+kubectl get service nginx-ingress-nginx-controller --namespace=default
