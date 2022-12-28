@@ -30,3 +30,5 @@ At the bottom of the Permissions tab is a Cross-origin Resource Sharing (CORS) b
     }
 ]
 ```
+#
+In the AWS web client, go to Cloudfront -> Distributions and click on Create Distribution. Under 'Web', click on Get Started.
