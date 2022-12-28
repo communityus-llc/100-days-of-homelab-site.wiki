@@ -74,5 +74,5 @@ Combining several correct but incomplete answers:
 - https://xrfoundation.github.io/ethereal-engine-docs/docs/devops_deployment/AWS_setup/#create-github-fork-of-ethereal-engine-repository
 #
 `code packages/ops/configs/aws-auth-template.yml`
--
+#
 `kubectl apply -f packages/ops/configs/aws-auth-template.yml`
