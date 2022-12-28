@@ -46,3 +46,22 @@ For Cache policy, you will need to make a new policy, which is easily done by cl
 Once the policy has been created, go back to the tab that you were creating the CloudFront distribution in. Click the refresh button to the right of the Cache policy selector to fetch your new policy, then click the selector, and your new policy should appear in the selector at the bottom of the list under the header 'Custom'. Select it.
 #
 For Origin request policy, select the option 'CORS-S3Origin'.
+# Route 53
+In the AWS web client, go to Route 53, then go into the Hosted Zone you made earlier. Click on Create Record.
+#
+The first record should be for the top-level domain, e.g. ethereal-engine.io, so leave the Record Name text field blank. Under Value/Route Traffic To, click on the dropdown and select Alias to Network Load Balancer. Select the region that your cluster is in. Where it says Choose Load Balancer, click the dropdown, and select the NLB that was created. Leave the Record Type as 'A - Route traffic to an IPv4 address and some AWS resources', then click Define Simple Record.
+#
+You can keep clicking Define Simple Record to make more records in one batch. When you're done, click Create Records.
+#
+You should make the following 'A' records to the loadbalancer, substituting your domain for 'ethereal-engine.io':
+```
+    ethereal-engine.io
+    *.ethereal-engine.io
+    @.ethereal-engine.io
+    api-dev.ethereal-engine.io
+    api.ethereal-engine.io
+    dev.ethereal-engine.io
+    instanceserver.ethereal-engine.io
+    instanceserver-dev.ethereal-engine.io
+```
+You also need to make an 'A' record pointing 'resources.ethereal-engine.io' to the CloudFront distribution you made earlier.
