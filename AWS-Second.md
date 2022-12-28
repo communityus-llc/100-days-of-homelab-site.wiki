@@ -8,4 +8,25 @@ You will see a Username and Password. The Username is like any other IAM user ID
 Put these in `SMTP_HOST` in `dev.template.values.yaml`
 # SNS
 In the AWS web client, go to SNS -> Topics and Create a new topic. Give it a name, and selected 'Standard' as the type, then click Create Topic. Name: `XREngine`
-
+# S3
+In the AWS web client, go to S3 -> Buckets and click Create Bucket. Name the bucket <name>-static-resources, e.g. ethereal-engine-static-resources, and have it be in Region us-east-1. Under Object Ownership, select 'ACLs enabled', and under that select 'Object Writer'. Under Block Public Access Settings For The Bucket, uncheck the checkbox Block all Public Access; you need the bucket to be publicly accessible. Check the box that pops up confirming that you know the contents are public. All other settings can be left to their default values; click Create Bucket.
+#
+Open the bucket's settings and go the Permissions tab. Midway down is 'Access control list'. Edit that, and Check the boxes for Objects:List and Bucket ACL:Read for 'Everyone (public access)'. Click the box with the warning label that appears that says "I understand the effects of these changes on my objects and buckets", then click Save Changes.
+#
+At the bottom of the Permissions tab is a Cross-origin Resource Sharing (CORS) box. It should have the following settings; if not, click Edit and copy this in:
+```
+[
+    {
+        "AllowedHeaders": [],
+        "AllowedMethods": [
+            "HEAD",
+            "GET",
+            "POST"
+        ],
+        "AllowedOrigins": [
+            "*"
+        ],
+        "ExposeHeaders": []
+    }
+]
+```
