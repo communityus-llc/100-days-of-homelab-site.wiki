@@ -76,3 +76,7 @@ Combining several correct but incomplete answers:
 `code packages/ops/configs/aws-auth-template.yml`
 #
 `kubectl apply -f packages/ops/configs/aws-auth-template.yml`
+# Useful
+`kubectl edit configmap aws-auth -n kube-system`
+#
+`aws sts get-caller-identity`
