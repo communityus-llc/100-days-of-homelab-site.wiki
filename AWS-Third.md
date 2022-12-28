@@ -7,11 +7,21 @@ ROUTE53 USER SECRET KEY
 S3 REGION
 S3 USER ACCESS KEY
 S3 USER SECRET KEY
+S3_STATIC_RESOURCES_BUCKET_NAME
 SMTP PASSWORD
 SMTP REGION
 SMTP USER ID
 SNS APPLICATION ID
 SNS REGION
+#
+```
+sql:
+  database: <db_name>
+  password: <password>
+  user: <username>
+  host: <RDS hostname>
+  port: 3306
+```
 # Socials
 FACEBOOK CLIENT ID
 GOOGLE CLIENT ID
