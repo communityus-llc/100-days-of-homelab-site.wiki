@@ -38,6 +38,15 @@ Open the top-level Additional Configuration dropdown (not the one within Connect
 Finally, click the Create Database button at the very bottom of the page.
 #
 Make RDS Public You will need to add a Security Group to the RDS instance that allows traffic over port 3306 (or whatever port you chose to run it on). You can have this SG only let in traffic from your IP address(es) if you want to be very secure about this, or from anywhere (0.0.0.0/0) if you're less concerned about someone getting access.
+#
+Grab `writer` instance hostname
+#
+On the AWS web client, go to EC2 -> Security Groups. There should be three SGs that have the node's name somewhere in their name; look for the one that is in the form eks-cluster-sg-<cluster_name>-<random_numbers>. It should NOT end with /ControlPlaneSecurityGroup or /ClusterSharedNodeSecurityGroup. Click on that, then the Inbound Rules tab, then click Edit Inbound Rules.
+#
+You'll need to add two rule sets:
+#
+-    `Type: Custom UDP; Port Range: 7000-8000; Source: Anywhere (or 'Custom 0.0.0.0/0')`
+-    `Type: Custom TCP; Port Range: 7000-8000; Source: Anywhere (or 'Custom 0.0.0.0/0')`
 # Fails
 `kubectl delete statefulset --all`
 #
