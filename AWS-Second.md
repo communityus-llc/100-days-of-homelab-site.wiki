@@ -65,3 +65,9 @@ You should make the following 'A' records to the loadbalancer, substituting your
     instanceserver-dev.ethereal-engine.io
 ```
 You also need to make an 'A' record pointing 'resources.ethereal-engine.io' to the CloudFront distribution you made earlier.
+- 
+Combining several correct but incomplete answers:
+1.    Only A records and AAAA are supported. Not CNAME records.
+2.    The Route53 "Alias Target" box matches against CloudFront distributions' "Alternate Domain Names" field. If you're creating a new record set for something.example.com, you should have already set the alternate domain name for one of your distributions to something.example.com.
+3.    The Route53 Management Console can be slow, and it might not find your distribution right away — wait until the distribution status is Deployed.
+
