@@ -32,3 +32,17 @@ At the bottom of the Permissions tab is a Cross-origin Resource Sharing (CORS) b
 ```
 #
 In the AWS web client, go to Cloudfront -> Distributions and click on Create Distribution. Under 'Web', click on Get Started.
+#
+Under Origin, click on the text box under Origin domain, and select the name of the S3 bucket you just made. The Name field should be automatically populated, and should be left as whatever that value is.
+#
+Several fields in Default cache behavior will be changed.
+#
+Under Viewer -> Viewer protocol policy, select 'Redirect HTTP to HTTPS' Under Viewer -. Allowed HTTP methods, select 'GET, HEAD, OPTIONS', and check Cache HTTP methods -> OPTIONS.
+#
+In Cache key and origin requests, leave it on Cache policy and origin request policy. If this option is not available, see the below subsection for Legacy cache settings
+#
+For Cache policy, you will need to make a new policy, which is easily done by clicking the link Create policy underneath the selector; this will open a new tab. Name this policy anything you want, e.g. 'Cached-on-headers', then under Cache key settings, click on the Headers selector and select 'Include the following headers'. A new selector should appear under that titled Add header. Click the selector, and check 'Host', 'Origin', 'Access-Control-Request-Method', and 'Access-Control-Request-Headers', then click away from the menu. Click the 'Create' button to create the new policy.
+#
+Once the policy has been created, go back to the tab that you were creating the CloudFront distribution in. Click the refresh button to the right of the Cache policy selector to fetch your new policy, then click the selector, and your new policy should appear in the selector at the bottom of the list under the header 'Custom'. Select it.
+#
+For Origin request policy, select the option 'CORS-S3Origin'.
