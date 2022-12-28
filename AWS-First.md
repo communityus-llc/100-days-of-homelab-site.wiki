@@ -47,6 +47,7 @@ You'll need to add two rule sets:
 #
 -    `Type: Custom UDP; Port Range: 7000-8000; Source: Anywhere (or 'Custom 0.0.0.0/0')`
 -    `Type: Custom TCP; Port Range: 7000-8000; Source: Anywhere (or 'Custom 0.0.0.0/0')`
+- 3306?
 # Fails
 `kubectl delete statefulset --all`
 #
