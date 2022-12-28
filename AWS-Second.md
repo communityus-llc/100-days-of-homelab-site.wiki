@@ -6,4 +6,6 @@ Go to an SES page and select 'SMTP Settings', then click the button 'Create My S
 You will see a Username and Password. The Username is like any other IAM user ID, but the Password needs to be transformed in order to make it a valid Secret.
 #
 Put these in `SMTP_HOST` in `dev.template.values.yaml`
+# SNS
+In the AWS web client, go to SNS -> Topics and Create a new topic. Give it a name, and selected 'Standard' as the type, then click Create Topic. Name: `XREngine`
 
