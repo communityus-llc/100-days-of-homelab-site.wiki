@@ -18,6 +18,26 @@
 gitlab: `packages/ops/configs/redis-values.yaml` and deploy with kubeapps
 #
 helm install -f ./packages/ops/configs/nginx-ingress-aws-values.yml nginx ingress-nginx/ingress-nginx
+# Database
+Go to RDS and click the Create Database button. Most options can be left at their default values. Amazon Aurora MySQL-Compatible Edition
+#
+The Master Username can be left as admin; enter a Master `Password` and then enter it again in Confirm Password.
+#
+Under DB instance class, pick an option that best meets your pricing needs. `db.r5.large`
+#
+Under Availability and Durability, -> Aurora Replica in another AZ.
+#
+Under Connectivity, make sure that it's in the VPC that was made as part of the EKS cluster.
+#
+Make RDS public If you want to be able to access it externally, you should set Public Access to 'Yes'.
+#
+Under VPC security group, select the ones titled eksctl-<EKS_cluster_name>-cluster-ClusterSharedNodeSecurityGroup-<random_string> and eks-clustersg-<EKS_cluster_name>-<random_string>.
+#
+Open the top-level Additional Configuration dropdown (not the one within Connectivity). Under Database Options-> Initial Database Name, name the default database and save this for later use in the Helm config file. Named: `xrenginedb`
+#
+Finally, click the Create Database button at the very bottom of the page.
+#
+Make RDS Public You will need to add a Security Group to the RDS instance that allows traffic over port 3306 (or whatever port you chose to run it on). You can have this SG only let in traffic from your IP address(es) if you want to be very secure about this, or from anywhere (0.0.0.0/0) if you're less concerned about someone getting access.
 # Fails
 `kubectl delete statefulset --all`
 #
