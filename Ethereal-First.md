@@ -35,4 +35,11 @@ export PATH="$HOME/.pyenv/bin:$PATH"
 eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
 exec "$SHELL" # Or just restart your terminal
+pyenv install --list | grep " 3\.[678]"
+pyenv install --list | grep "jython"
+pyenv install --list
+pyenv install -v 3.8.16 # pyenv install 3.8.16
+ls ~/.pyenv/versions/ # pyenv uninstall 3.8.16
+pyenv versions
+pyenv global 3.8.16
 ```
