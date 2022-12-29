@@ -18,8 +18,8 @@ sudo passwd azureuser
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 exec "$SHELL" # Or just restart your terminal
-nvm install 16
-nvm use 16
+nvm install 16 # 17.5.0
+nvm use 16 # 17.5.0
 ```
 #
 search: `python version manager`
