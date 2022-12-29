@@ -61,4 +61,165 @@ MYSQL_TEST_USER=server
 MYSQL_TEST_PASSWORD=password
 MYSQL_TEST_DATABASE=xrengine
 MYSQL_TEST_HOST=127.0.0.1
+MYSQL_TEST_PORT=3305
+MYSQL_TEST_URL=
+# --------------------------------
+
+
+# Server variables ---------------
+SERVER_MODE=local
+SERVER_HOST=localhost
+SERVER_PORT=3030
+SERVER_URL=https://localhost:3030
+CORS_SERVER_PORT=3029
+# Switch to `true` to disable logging (useful for unit tests)
+VITE_DISABLE_LOG=false
+DISABLE_SERVER_LOG=false
+
+SERVER_PUBLIC_DIR=
+PERFORM_DRY_RUN=false
+STORAGE_PROVIDER=local
+LOCAL_STORAGE_PROVIDER=localhost:8642
+LOCAL_STORAGE_PROVIDER_PORT=8642
+GOOGLE_ANALYTICS_TRACKING_ID=
+HUB_ENDPOINT=https://xrengine.io
+INSTANCESERVER_UNREACHABLE_TIMEOUT_SECONDS=10
+
+
+
+MATCHMAKER_EMULATION_MODE=true
+# --------------------------------
+
+
+# Task server variables ---------------
+TASKSERVER_PORT=3033
+# --------------------------------
+
+
+# Kubernates ---------------------
+KUBERNETES=false
+KUBERNETES_SERVICE_HOST=
+KUBERNETES_PORT_443_TCP_PORT=
+# --------------------------------
+
+# Game server variables ----------
+INSTANCESERVER_DOMAIN=00000.instanceserver-test.xrengine.io
+RTC_START_PORT=40000
+RTC_END_PORT=49999
+RTC_PORT_BLOCK_SIZE=50
+INSTANCESERVER_HOST=localhost
+INSTANCESERVER_PORT=3031
+INSTANCESERVER_MODE=local
+INSTANCESERVER_SHUTDOWN_DELAY_MS=30000
+# --------------------------------
+
+# Email variables ----------------
+SMTP_HOST=email-smtp.us-west-1.amazonaws.com
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER=AKIARQM6EGKHDSORVC6Z
+SMTP_PASS=
+SMTP_FROM_NAME=noreply
+SMTP_FROM_EMAIL=<ENTER_SENDER_EMAIL>
+# --------------------------------
+
+# Authentication -----------------
+AUTH_SECRET=test
+
+DISCORD_CALLBACK_URL=https://localhost:3000/auth/oauth/discord
+DISCORD_CLIENT_ID=928436900031787030
+DISCORD_CLIENT_SECRET=
+
+FACEBOOK_CALLBACK_URL=https://localhost:3000/auth/oauth/facebook
+FACEBOOK_CLIENT_ID=262344435023143
+FACEBOOK_CLIENT_SECRET=
+
+GITHUB_CALLBACK_URL=https://localhost:3000/auth/oauth/github
+GITHUB_APP_ID=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+
+GOOGLE_CALLBACK_URL=https://localhost:3000/auth/oauth/google
+GOOGLE_CLIENT_ID=502422558160-5co6malq1jaj7qnnf1jjreia2pr9jjvm.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=
+
+LINKEDIN_CALLBACK_URL=https://localhost:3000/auth/oauth/linkedin
+LINKEDIN_CLIENT_ID=
+LINKEDIN_CLIENT_SECRET=
+
+TWITTER_CALLBACK_URL=https://localhost:3000/auth/oauth/twitter
+TWITTER_CLIENT_ID=
+TWITTER_CLIENT_SECRET=
+# --------------------------------
+
+# AWS variables
+# - SMS
+AWS_SMS_ACCESS_KEY_ID=AKIARQM6EGKHAEN2K47Y
+AWS_SMS_REGION=us-west-1
+AWS_SMS_SECRET_ACCESS_KEY=
+AWS_SMS_TOPIC_ARN=arn:aws:sns:us-west-1:103947711118:theoverlay
+AWS_SMS_APPLICATION_ID=
+AWS_SMS_SENDER_ID=
+
+# - Cloud front
+STORAGE_CLOUDFRONT_DOMAIN=resources.xrengine.io
+STORAGE_CLOUDFRONT_DISTRIBUTION_ID=E3E9EQTR0OYMND
+STORAGE_CLOUDFRONT_REGION=us-west-1
+
+# - S3
+STORAGE_S3_REGION=us-west-1
+STORAGE_S3_STATIC_RESOURCE_BUCKET=xrengine-static-resources
+STORAGE_S3_AVATAR_DIRECTORY=avatars
+
+# Possible values:
+# local - for local development,
+# dev - for live development environment,
+# <empty or not defined> - for production environment,
+STORAGE_S3_DEV_MODE=local
+
+# - Route 53
+ROUTE53_HOSTED_ZONE_ID=
+ROUTE53_ACCESS_KEY_ID=
+ROUTE53_ACCESS_KEY_SECRET=
+
+# - keys
+STORAGE_AWS_ACCESS_KEY_ID=
+STORAGE_AWS_ACCESS_KEY_SECRET=
+# --------------------------------
+
+
+# Chargebee variables ------------
+CHARGEBEE_SITE=xrengine-test
+CHARGEBEE_API_KEY=
+# --------------------------------
+
+# Coil web payment config
+# Optional ILP/Interledger payment pointer (such as from an Uphold wallet)
+COIL_PAYMENT_POINTER=
+# Optional COIL API OAuth2 client registration id
+COIL_API_CLIENT_ID=
+# Optional COIL API OAuth2 client registration client_secret
+COIL_API_CLIENT_SECRET=
+
+# Redish variables ---------------
+REDIS_ENABLED=true
+REDIS_ADDRESS=localhost
+REDIS_PORT=6379
+# REDIS_PASSWORD=
+# --------------------------------
+
+#define user scope
+DEFAULT_USER_SCOPES=editor:write,location:read,location:write
+
+#define Blockchain url
+BLOCKCHAIN_URL=http://localhost:8080/api/v1
+BLOCKCHAIN_URL_SECRET=secret
+
+# IPFS
+USE_IPFS=
+
+FRONTEND_SERVICE_URL=https://local-matchmaking.xrengine.io/v1/frontendservice
+
+#define logging url
+ELASTIC_HOST=http://localhost:9200
 ```
