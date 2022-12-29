@@ -53,4 +53,19 @@ pyenv global 3.8.16
 ```
 for remote desktop I had to reboot to get pip3 working, maybe don't need to alias the shims `alias pip=pip3` bad practice use update alternative instead more here: https://stackoverflow.com/questions/44455001/how-to-change-pip3-command-to-be-pip
 #
+docker version manager
+- https://github.com/howtowhale/dvm
+```
+curl -sL https://howtowhale.github.io/dvm/downloads/latest/install.sh | sh
+sudo nano ~/.bashrc
+```
+put in
+```
+source /home/azureuser/.dvm/dvm.sh
+```
+cont.
+```
+exec "$SHELL" # Or just restart your terminal
+```
+#
 `wget https://github.com/XRFoundation/XREngine-Control-Center/releases/download/v0.0.9/XREngine-Control-Center-0.0.9.AppImage`
