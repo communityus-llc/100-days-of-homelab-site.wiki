@@ -43,3 +43,5 @@ ls ~/.pyenv/versions/ # pyenv uninstall 3.8.16
 pyenv versions
 pyenv global 3.8.16
 ```
+#
+`wget https://github.com/XRFoundation/XREngine-Control-Center/releases/download/v0.0.9/XREngine-Control-Center-0.0.9.AppImage`
