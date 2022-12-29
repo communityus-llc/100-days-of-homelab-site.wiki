@@ -53,6 +53,9 @@ pyenv global 3.8.16
 ```
 for remote desktop I had to reboot to get pip3 working, maybe don't need to alias the shims `alias pip=pip3` bad practice use update alternative instead more here: https://stackoverflow.com/questions/44455001/how-to-change-pip3-command-to-be-pip
 #
+https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
+sudo apt  install docker-compose
+#
 docker version manager
 - https://github.com/howtowhale/dvm
 ```
