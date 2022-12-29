@@ -75,6 +75,10 @@ virtualbox: `sudo apt install virtualbox`
 helm
 #
 kubectl
+```
+sudo apt-get install -y ca-certificates curl
+```
+consider snap: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 #
 docker version manager
 - https://github.com/howtowhale/dvm
