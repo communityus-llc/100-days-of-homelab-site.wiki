@@ -42,7 +42,8 @@ pyenv install -v 3.8.16 # pyenv install 3.8.16
 ls ~/.pyenv/versions/ # pyenv uninstall 3.8.16
 pyenv versions
 pyenv global 3.8.16
+# ??? sudo update-alternatives --install /usr/bin/pip pip /usr/bin/pip3 1
 ```
-sudo update-alternatives --install /usr/bin/pip pip /usr/bin/pip3 1
+for remote desktop I had to reboot to get pip3 working, maybe don't need to alias the shims `alias pip=pip3` bad practice use update alternative instead more here: https://stackoverflow.com/questions/44455001/how-to-change-pip3-command-to-be-pip
 #
 `wget https://github.com/XRFoundation/XREngine-Control-Center/releases/download/v0.0.9/XREngine-Control-Center-0.0.9.AppImage`
