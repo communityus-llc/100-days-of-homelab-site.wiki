@@ -72,7 +72,7 @@ sudo cp minikube-linux-amd64 /usr/local/bin/minikube
 sudo chmod +x /usr/local/bin/minikube
 ```
 #
-virtualbox: `sudo apt install virtualbox`
+virtualbox: https://www.techrepublic.com/article/install-virtualbox-ubuntu/
 #
 helm
 #
