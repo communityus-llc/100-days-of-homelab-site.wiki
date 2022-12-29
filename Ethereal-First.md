@@ -31,7 +31,8 @@ libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
 ```
 ```
 curl https://pyenv.run | bash
-sudo nano ~/.bashrc
+nano ~/.bashrc
+nano ~/.profile
 ```
 Add below to it
 ```
