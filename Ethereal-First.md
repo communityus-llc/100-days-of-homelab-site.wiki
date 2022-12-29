@@ -31,9 +31,15 @@ libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
 ```
 ```
 curl https://pyenv.run | bash
+sudo nano ~/.bashrc
+```
+Add below to it
+```
 export PATH="$HOME/.pyenv/bin:$PATH"
 eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
+```
+```
 exec "$SHELL" # Or just restart your terminal
 pyenv install --list | grep " 3\.[678]"
 pyenv install --list | grep "jython"
