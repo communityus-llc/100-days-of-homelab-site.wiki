@@ -1,4 +1,4 @@
-open port: `3389`
+open ports: `3000, 3001 ,3029, 3030, 3031, 3032, 3389, 8642`
 - https://learn.microsoft.com/en-us/azure/virtual-machines/linux/use-remote-desktop?tabs=azure-cli
 ```
 sudo apt-get update
