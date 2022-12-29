@@ -39,6 +39,7 @@ export PATH="$HOME/.pyenv/bin:$PATH"
 eval "$(pyenv init -)"
 eval "$(pyenv virtualenv-init -)"
 ```
+save then carry on
 ```
 exec "$SHELL" # Or just restart your terminal
 pyenv install --list | grep " 3\.[678]"
