@@ -17,7 +17,22 @@ sudo passwd azureuser
 - https://github.com/nvm-sh/nvm
 ```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
-exit
+exec "$SHELL" # Or just restart your terminal
 nvm install 16
 nvm use 16
+```
+#
+search: `python version manager`
+- https://realpython.com/intro-to-pyenv/
+```
+sudo apt-get install -y make build-essential libssl-dev zlib1g-dev \
+libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev \
+libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
+```
+```
+curl https://pyenv.run | bash
+export PATH="$HOME/.pyenv/bin:$PATH"
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+exec "$SHELL" # Or just restart your terminal
 ```
