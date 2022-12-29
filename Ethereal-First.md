@@ -62,6 +62,20 @@ Got permission denied while trying to connect to the Docker daemon socket at uni
 ```
 sudo chmod 666 /var/run/docker.sock
 #
+minikube
+```
+sudo apt install -y curl wget apt-transport-https
+wget https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+sudo cp minikube-linux-amd64 /usr/local/bin/minikube
+sudo chmod +x /usr/local/bin/minikube
+```
+#
+virtualbox: `sudo apt install virtualbox`
+#
+helm
+#
+kubectl
+#
 docker version manager
 - https://github.com/howtowhale/dvm
 ```
